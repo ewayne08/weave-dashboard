@@ -1,0 +1,6 @@
+raw_data.json
+posthog-repo/
+__pycache__/
+*.pyc
+debug.py
+check_rate.py

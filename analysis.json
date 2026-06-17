@@ -1,0 +1,1212 @@
+{
+  "since": "2026-03-19",
+  "analyzed_at": "2026-06-17T22:05:17.454198+00:00",
+  "total_contributors": 72,
+  "total_prs": 1000,
+  "total_issues": 305,
+  "total_reviews_sampled": 489,
+  "top5": [
+    {
+      "login": "Gilbert09",
+      "avatar": "https://avatars.githubusercontent.com/u/1459269?v=4",
+      "commits": 443,
+      "additions": 0,
+      "deletions": 0,
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "prs_authored": 272,
+      "reviews_given": 62,
+      "unique_authors_reviewed": [
+        "Gilbert09",
+        "Piccirello",
+        "MarconLP",
+        "mendral-app[bot]",
+        "andrewm4894",
+        "danielcarletti"
+      ],
+      "substantive_reviews": 1,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "delivery_raw": 31.564020878177782,
+      "review_raw": 121.61938431595708,
+      "areas": [
+        "feature-flags",
+        "billing",
+        "backend",
+        "testing",
+        "docs",
+        "infra",
+        "data",
+        "frontend",
+        "pipeline"
+      ],
+      "scope_raw": 9,
+      "bug_raw": 0.0,
+      "consistency_raw": 1.28232187367175,
+      "max_streak": 6,
+      "delivery_score": 100.0,
+      "review_score": 7.1,
+      "scope_score": 100.0,
+      "bug_score": 0.0,
+      "consistency_score": 83.9,
+      "impact_score": 59.4
+    },
+    {
+      "login": "pauldambra",
+      "avatar": "https://avatars.githubusercontent.com/u/984817?v=4",
+      "commits": 501,
+      "additions": 0,
+      "deletions": 0,
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "prs_authored": 47,
+      "reviews_given": 57,
+      "unique_authors_reviewed": [
+        "pauldambra",
+        "fercgomes",
+        "clr182",
+        "posthog[bot]"
+      ],
+      "substantive_reviews": 9,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "delivery_raw": 24.073451069782553,
+      "review_raw": 98.98043161469717,
+      "areas": [
+        "feature-flags",
+        "backend",
+        "session-replay",
+        "testing",
+        "docs",
+        "infra",
+        "data",
+        "frontend",
+        "pipeline"
+      ],
+      "scope_raw": 9,
+      "bug_raw": 0.0,
+      "consistency_raw": 1.5278114659230517,
+      "max_streak": 13,
+      "delivery_score": 76.3,
+      "review_score": 5.8,
+      "scope_score": 100.0,
+      "bug_score": 0.0,
+      "consistency_score": 100.0,
+      "impact_score": 55.5
+    },
+    {
+      "login": "andrewm4894",
+      "avatar": "https://avatars.githubusercontent.com/u/2178292?v=4",
+      "commits": 237,
+      "additions": 0,
+      "deletions": 0,
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "prs_authored": 31,
+      "reviews_given": 22,
+      "unique_authors_reviewed": [
+        "VojtechBartos",
+        "joshsny",
+        "Twixes",
+        "sortafreel",
+        "skoob13",
+        "andrewm4894"
+      ],
+      "substantive_reviews": 3,
+      "bugs_fixed": 1,
+      "issues_closed": 20,
+      "delivery_raw": 17.506564563305794,
+      "review_raw": 45.72888850279986,
+      "areas": [
+        "feature-flags",
+        "backend",
+        "session-replay",
+        "docs",
+        "data",
+        "pipeline"
+      ],
+      "scope_raw": 6,
+      "bug_raw": 8.396901541768747,
+      "consistency_raw": 1.3069738230793544,
+      "max_streak": 7,
+      "delivery_score": 55.5,
+      "review_score": 2.7,
+      "scope_score": 66.7,
+      "bug_score": 68.7,
+      "consistency_score": 85.5,
+      "impact_score": 51.0
+    },
+    {
+      "login": "MattPua",
+      "avatar": "https://avatars.githubusercontent.com/u/3376526?v=4",
+      "commits": 125,
+      "additions": 0,
+      "deletions": 0,
+      "active_weeks": 11,
+      "total_weeks": 13,
+      "prs_authored": 20,
+      "reviews_given": 30,
+      "unique_authors_reviewed": [
+        "vdekrijger",
+        "MattPua",
+        "yasen-posthog"
+      ],
+      "substantive_reviews": 2,
+      "bugs_fixed": 4,
+      "issues_closed": 10,
+      "delivery_raw": 12.458912045351198,
+      "review_raw": 42.97512519471661,
+      "areas": [
+        "feature-flags",
+        "billing",
+        "session-replay",
+        "data",
+        "frontend",
+        "pipeline"
+      ],
+      "scope_raw": 6,
+      "bug_raw": 12.228050592027511,
+      "consistency_raw": 1.1754617175324376,
+      "max_streak": 6,
+      "delivery_score": 39.5,
+      "review_score": 2.5,
+      "scope_score": 66.7,
+      "bug_score": 100.0,
+      "consistency_score": 76.9,
+      "impact_score": 50.4
+    },
+    {
+      "login": "haacked",
+      "avatar": "https://avatars.githubusercontent.com/u/19977?v=4",
+      "commits": 115,
+      "additions": 0,
+      "deletions": 0,
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "prs_authored": 18,
+      "reviews_given": 24,
+      "unique_authors_reviewed": [
+        "Gilbert09",
+        "darkopia",
+        "z0br0wn",
+        "rubychilds",
+        "igennova",
+        "gustavohstrassburger",
+        "patricio-posthog",
+        "nickbest-ph",
+        "ksvat",
+        "lucasheriques",
+        "haacked",
+        "posthog[bot]"
+      ],
+      "substantive_reviews": 9,
+      "bugs_fixed": 2,
+      "issues_closed": 11,
+      "delivery_raw": 12.919990384317073,
+      "review_raw": 73.1010566876538,
+      "areas": [
+        "feature-flags",
+        "backend",
+        "testing",
+        "docs",
+        "infra",
+        "data",
+        "pipeline"
+      ],
+      "scope_raw": 7,
+      "bug_raw": 8.516262916815524,
+      "consistency_raw": 1.3069738230793544,
+      "max_streak": 7,
+      "delivery_score": 40.9,
+      "review_score": 4.3,
+      "scope_score": 77.8,
+      "bug_score": 69.6,
+      "consistency_score": 85.5,
+      "impact_score": 50.1
+    }
+  ],
+  "all_ranked": [
+    {
+      "login": "Gilbert09",
+      "avatar": "https://avatars.githubusercontent.com/u/1459269?v=4",
+      "impact_score": 59.4,
+      "delivery_score": 100.0,
+      "review_score": 7.1,
+      "scope_score": 100.0,
+      "bug_score": 0.0,
+      "consistency_score": 83.9,
+      "commits": 443,
+      "prs_authored": 272,
+      "reviews_given": 62,
+      "areas": [
+        "feature-flags",
+        "billing",
+        "backend",
+        "testing",
+        "docs",
+        "infra",
+        "data",
+        "frontend",
+        "pipeline"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 6,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "pauldambra",
+      "avatar": "https://avatars.githubusercontent.com/u/984817?v=4",
+      "impact_score": 55.5,
+      "delivery_score": 76.3,
+      "review_score": 5.8,
+      "scope_score": 100.0,
+      "bug_score": 0.0,
+      "consistency_score": 100.0,
+      "commits": 501,
+      "prs_authored": 47,
+      "reviews_given": 57,
+      "areas": [
+        "feature-flags",
+        "backend",
+        "session-replay",
+        "testing",
+        "docs",
+        "infra",
+        "data",
+        "frontend",
+        "pipeline"
+      ],
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "max_streak": 13,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "andrewm4894",
+      "avatar": "https://avatars.githubusercontent.com/u/2178292?v=4",
+      "impact_score": 51.0,
+      "delivery_score": 55.5,
+      "review_score": 2.7,
+      "scope_score": 66.7,
+      "bug_score": 68.7,
+      "consistency_score": 85.5,
+      "commits": 237,
+      "prs_authored": 31,
+      "reviews_given": 22,
+      "areas": [
+        "feature-flags",
+        "backend",
+        "session-replay",
+        "docs",
+        "data",
+        "pipeline"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 7,
+      "bugs_fixed": 1,
+      "issues_closed": 20,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "MattPua",
+      "avatar": "https://avatars.githubusercontent.com/u/3376526?v=4",
+      "impact_score": 50.4,
+      "delivery_score": 39.5,
+      "review_score": 2.5,
+      "scope_score": 66.7,
+      "bug_score": 100.0,
+      "consistency_score": 76.9,
+      "commits": 125,
+      "prs_authored": 20,
+      "reviews_given": 30,
+      "areas": [
+        "feature-flags",
+        "billing",
+        "session-replay",
+        "data",
+        "frontend",
+        "pipeline"
+      ],
+      "active_weeks": 11,
+      "total_weeks": 13,
+      "max_streak": 6,
+      "bugs_fixed": 4,
+      "issues_closed": 10,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "haacked",
+      "avatar": "https://avatars.githubusercontent.com/u/19977?v=4",
+      "impact_score": 50.1,
+      "delivery_score": 40.9,
+      "review_score": 4.3,
+      "scope_score": 77.8,
+      "bug_score": 69.6,
+      "consistency_score": 85.5,
+      "commits": 115,
+      "prs_authored": 18,
+      "reviews_given": 24,
+      "areas": [
+        "feature-flags",
+        "backend",
+        "testing",
+        "docs",
+        "infra",
+        "data",
+        "pipeline"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 7,
+      "bugs_fixed": 2,
+      "issues_closed": 11,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "robbie-c",
+      "avatar": "https://avatars.githubusercontent.com/u/2056078?v=4",
+      "impact_score": 44.5,
+      "delivery_score": 45.6,
+      "review_score": 0.4,
+      "scope_score": 77.8,
+      "bug_score": 26.6,
+      "consistency_score": 89.4,
+      "commits": 144,
+      "prs_authored": 22,
+      "reviews_given": 6,
+      "areas": [
+        "backend",
+        "testing",
+        "docs",
+        "infra",
+        "data",
+        "frontend",
+        "pipeline"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 10,
+      "bugs_fixed": 1,
+      "issues_closed": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "skoob13",
+      "avatar": "https://avatars.githubusercontent.com/u/13541795?v=4",
+      "impact_score": 41.9,
+      "delivery_score": 45.7,
+      "review_score": 1.3,
+      "scope_score": 66.7,
+      "bug_score": 12.3,
+      "consistency_score": 100.0,
+      "commits": 123,
+      "prs_authored": 19,
+      "reviews_given": 12,
+      "areas": [
+        "feature-flags",
+        "backend",
+        "testing",
+        "data",
+        "frontend",
+        "pipeline"
+      ],
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "max_streak": 13,
+      "bugs_fixed": 1,
+      "issues_closed": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "webjunkie",
+      "avatar": "https://avatars.githubusercontent.com/u/59713?v=4",
+      "impact_score": 41.8,
+      "delivery_score": 50.0,
+      "review_score": 3.9,
+      "scope_score": 66.7,
+      "bug_score": 0.0,
+      "consistency_score": 100.0,
+      "commits": 211,
+      "prs_authored": 18,
+      "reviews_given": 28,
+      "areas": [
+        "feature-flags",
+        "backend",
+        "testing",
+        "docs",
+        "infra",
+        "frontend"
+      ],
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "max_streak": 13,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "sampennington",
+      "avatar": "https://avatars.githubusercontent.com/u/56024559?v=4",
+      "impact_score": 41.5,
+      "delivery_score": 53.9,
+      "review_score": 5.8,
+      "scope_score": 66.7,
+      "bug_score": 2.5,
+      "consistency_score": 85.5,
+      "commits": 307,
+      "prs_authored": 24,
+      "reviews_given": 41,
+      "areas": [
+        "backend",
+        "testing",
+        "session-replay",
+        "infra",
+        "data",
+        "frontend"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 7,
+      "bugs_fixed": 0,
+      "issues_closed": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "rnegron",
+      "avatar": "https://avatars.githubusercontent.com/u/4153103?v=4",
+      "impact_score": 39.7,
+      "delivery_score": 44.9,
+      "review_score": 0.6,
+      "scope_score": 66.7,
+      "bug_score": 0.0,
+      "consistency_score": 100.0,
+      "commits": 187,
+      "prs_authored": 14,
+      "reviews_given": 6,
+      "areas": [
+        "backend",
+        "testing",
+        "docs",
+        "infra",
+        "data",
+        "frontend"
+      ],
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "max_streak": 13,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "gustavohstrassburger",
+      "avatar": "https://avatars.githubusercontent.com/u/9598562?v=4",
+      "impact_score": 34.8,
+      "delivery_score": 23.8,
+      "review_score": 0.0,
+      "scope_score": 44.4,
+      "bug_score": 47.5,
+      "consistency_score": 85.5,
+      "commits": 64,
+      "prs_authored": 6,
+      "reviews_given": 1,
+      "areas": [
+        "frontend",
+        "feature-flags",
+        "testing",
+        "data"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 7,
+      "bugs_fixed": 2,
+      "issues_closed": 3,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "veryayskiy",
+      "avatar": "https://avatars.githubusercontent.com/u/13624984?v=4",
+      "impact_score": 34.7,
+      "delivery_score": 40.9,
+      "review_score": 0.7,
+      "scope_score": 44.4,
+      "bug_score": 2.5,
+      "consistency_score": 100.0,
+      "commits": 117,
+      "prs_authored": 14,
+      "reviews_given": 9,
+      "areas": [
+        "frontend",
+        "docs",
+        "data",
+        "pipeline"
+      ],
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "max_streak": 13,
+      "bugs_fixed": 0,
+      "issues_closed": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "MattBro",
+      "avatar": "https://avatars.githubusercontent.com/u/9833550?v=4",
+      "impact_score": 34.6,
+      "delivery_score": 24.6,
+      "review_score": 0.6,
+      "scope_score": 33.3,
+      "bug_score": 58.9,
+      "consistency_score": 85.5,
+      "commits": 109,
+      "prs_authored": 5,
+      "reviews_given": 7,
+      "areas": [
+        "frontend",
+        "billing",
+        "docs"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 7,
+      "bugs_fixed": 0,
+      "issues_closed": 24,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "TueHaulund",
+      "avatar": "https://avatars.githubusercontent.com/u/2675352?v=4",
+      "impact_score": 34.0,
+      "delivery_score": 39.3,
+      "review_score": 1.3,
+      "scope_score": 44.4,
+      "bug_score": 0.0,
+      "consistency_score": 100.0,
+      "commits": 109,
+      "prs_authored": 13,
+      "reviews_given": 11,
+      "areas": [
+        "frontend",
+        "session-replay",
+        "infra",
+        "pipeline"
+      ],
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "max_streak": 13,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "rafaeelaudibert",
+      "avatar": "https://avatars.githubusercontent.com/u/32079912?v=4",
+      "impact_score": 31.9,
+      "delivery_score": 38.2,
+      "review_score": 2.4,
+      "scope_score": 44.4,
+      "bug_score": 0.0,
+      "consistency_score": 85.5,
+      "commits": 123,
+      "prs_authored": 14,
+      "reviews_given": 18,
+      "areas": [
+        "feature-flags",
+        "testing",
+        "infra",
+        "docs"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 7,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "arthurdedeus",
+      "avatar": "https://avatars.githubusercontent.com/u/54866778?v=4",
+      "impact_score": 31.7,
+      "delivery_score": 30.6,
+      "review_score": 0.8,
+      "scope_score": 33.3,
+      "bug_score": 29.4,
+      "consistency_score": 85.5,
+      "commits": 77,
+      "prs_authored": 10,
+      "reviews_given": 7,
+      "areas": [
+        "feature-flags",
+        "data",
+        "pipeline"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 7,
+      "bugs_fixed": 0,
+      "issues_closed": 12,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "vdekrijger",
+      "avatar": "https://avatars.githubusercontent.com/u/66254686?v=4",
+      "impact_score": 30.9,
+      "delivery_score": 27.1,
+      "review_score": 0.8,
+      "scope_score": 55.6,
+      "bug_score": 0.0,
+      "consistency_score": 85.5,
+      "commits": 85,
+      "prs_authored": 7,
+      "reviews_given": 13,
+      "areas": [
+        "billing",
+        "backend",
+        "infra",
+        "data",
+        "frontend"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 7,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "lricoy",
+      "avatar": "https://avatars.githubusercontent.com/u/2034367?v=4",
+      "impact_score": 30.7,
+      "delivery_score": 35.7,
+      "review_score": 0.5,
+      "scope_score": 33.3,
+      "bug_score": 0.0,
+      "consistency_score": 100.0,
+      "commits": 133,
+      "prs_authored": 9,
+      "reviews_given": 7,
+      "areas": [
+        "backend",
+        "data",
+        "pipeline"
+      ],
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "max_streak": 13,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "carlos-marchal-ph",
+      "avatar": "https://avatars.githubusercontent.com/u/228468567?v=4",
+      "impact_score": 30.4,
+      "delivery_score": 23.0,
+      "review_score": 0.1,
+      "scope_score": 11.1,
+      "bug_score": 57.8,
+      "consistency_score": 91.4,
+      "commits": 56,
+      "prs_authored": 6,
+      "reviews_given": 2,
+      "areas": [
+        "data"
+      ],
+      "active_weeks": 12,
+      "total_weeks": 13,
+      "max_streak": 12,
+      "bugs_fixed": 1,
+      "issues_closed": 15,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "mp-hog",
+      "avatar": "https://avatars.githubusercontent.com/u/252936290?v=4",
+      "impact_score": 29.9,
+      "delivery_score": 23.8,
+      "review_score": 0.1,
+      "scope_score": 44.4,
+      "bug_score": 0.0,
+      "consistency_score": 100.0,
+      "commits": 65,
+      "prs_authored": 5,
+      "reviews_given": 2,
+      "areas": [
+        "frontend",
+        "feature-flags",
+        "docs",
+        "data"
+      ],
+      "active_weeks": 13,
+      "total_weeks": 13,
+      "max_streak": 13,
+      "bugs_fixed": 0,
+      "issues_closed": 0,
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "top5_weekly": [
+    {
+      "login": "Gilbert09",
+      "weekly_data": [
+        {
+          "week": 1774137600,
+          "commits": 13,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1774742400,
+          "commits": 1,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775347200,
+          "commits": 4,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775952000,
+          "commits": 13,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1776556800,
+          "commits": 34,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777161600,
+          "commits": 30,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777766400,
+          "commits": 0,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778371200,
+          "commits": 2,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778976000,
+          "commits": 4,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1779580800,
+          "commits": 5,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780185600,
+          "commits": 59,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780790400,
+          "commits": 93,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1781395200,
+          "commits": 185,
+          "additions": 0,
+          "deletions": 0
+        }
+      ]
+    },
+    {
+      "login": "pauldambra",
+      "weekly_data": [
+        {
+          "week": 1774137600,
+          "commits": 10,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1774742400,
+          "commits": 27,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775347200,
+          "commits": 22,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775952000,
+          "commits": 25,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1776556800,
+          "commits": 45,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777161600,
+          "commits": 55,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777766400,
+          "commits": 50,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778371200,
+          "commits": 28,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778976000,
+          "commits": 52,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1779580800,
+          "commits": 34,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780185600,
+          "commits": 44,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780790400,
+          "commits": 80,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1781395200,
+          "commits": 29,
+          "additions": 0,
+          "deletions": 0
+        }
+      ]
+    },
+    {
+      "login": "andrewm4894",
+      "weekly_data": [
+        {
+          "week": 1774137600,
+          "commits": 9,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1774742400,
+          "commits": 24,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775347200,
+          "commits": 15,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775952000,
+          "commits": 14,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1776556800,
+          "commits": 40,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777161600,
+          "commits": 12,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777766400,
+          "commits": 14,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778371200,
+          "commits": 0,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778976000,
+          "commits": 8,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1779580800,
+          "commits": 11,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780185600,
+          "commits": 12,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780790400,
+          "commits": 49,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1781395200,
+          "commits": 29,
+          "additions": 0,
+          "deletions": 0
+        }
+      ]
+    },
+    {
+      "login": "MattPua",
+      "weekly_data": [
+        {
+          "week": 1774137600,
+          "commits": 20,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1774742400,
+          "commits": 21,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775347200,
+          "commits": 12,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775952000,
+          "commits": 5,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1776556800,
+          "commits": 12,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777161600,
+          "commits": 1,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777766400,
+          "commits": 0,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778371200,
+          "commits": 0,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778976000,
+          "commits": 4,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1779580800,
+          "commits": 8,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780185600,
+          "commits": 12,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780790400,
+          "commits": 20,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1781395200,
+          "commits": 10,
+          "additions": 0,
+          "deletions": 0
+        }
+      ]
+    },
+    {
+      "login": "haacked",
+      "weekly_data": [
+        {
+          "week": 1774137600,
+          "commits": 13,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1774742400,
+          "commits": 12,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775347200,
+          "commits": 1,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1775952000,
+          "commits": 3,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1776556800,
+          "commits": 7,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777161600,
+          "commits": 10,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1777766400,
+          "commits": 10,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778371200,
+          "commits": 0,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1778976000,
+          "commits": 4,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1779580800,
+          "commits": 6,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780185600,
+          "commits": 11,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1780790400,
+          "commits": 16,
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "week": 1781395200,
+          "commits": 22,
+          "additions": 0,
+          "deletions": 0
+        }
+      ]
+    }
+  ],
+  "methodology": {
+    "delivery": {
+      "weight": 0.25,
+      "description": "Log-scaled commits * active weeks ratio * PR count factor. Rewards engineers who ship completed units of work consistently, not code dumps."
+    },
+    "review_influence": {
+      "weight": 0.25,
+      "description": "Reviews given * substantive review bonus * breadth of authors reviewed. Rewards detailed cross-team reviews."
+    },
+    "scope_breadth": {
+      "weight": 0.2,
+      "description": "Number of distinct codebase areas touched (frontend, backend, pipeline, infra, etc). Rewards cross-cutting work."
+    },
+    "bug_resolution": {
+      "weight": 0.15,
+      "description": "Bugs fixed * age bonus + issues closed. Fixing old bugs gets more credit than fresh ones."
+    },
+    "consistency": {
+      "weight": 0.15,
+      "description": "Active weeks ratio * streak bonus. Sustained contribution over time trumps heroic one-week sprints."
+    }
+  }
+}

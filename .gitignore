@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 debug.py
 check_rate.py
+
+.vercel
